@@ -68,3 +68,4 @@ python data_pipeline.py
 # Ingest, scale, train model, and evaluate
 python train_pipeline.py
 ```
+# HFT-Quant-Analytics
