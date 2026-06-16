@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Streamlit config and caches
+.streamlit/
+
+# Local datasets (prevent pushing large CSVs)
+project_dataset/
+
+# OS specific files
+.DS_Store
+Thumbs.db
